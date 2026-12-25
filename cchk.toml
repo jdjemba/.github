@@ -2,6 +2,7 @@
 # https://www.conventionalcommits.org
 conventional_commits = true
 subject_imperative = true
+require_verified = true
 
 [branch]
 # https://conventionalbranch.org
