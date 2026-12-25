@@ -3,6 +3,12 @@
 conventional_commits = true
 subject_imperative = true
 require_verified = true
+ai_attribution = "disclose"
+
+[pull_request]
+max_changed_lines = 200
+ai_max_changed_lines = 50
+max_changed_files = 10
 
 [branch]
 # https://conventionalbranch.org
