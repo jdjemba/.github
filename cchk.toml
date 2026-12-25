@@ -6,10 +6,29 @@ require_verified = true
 ai_attribution = "disclose"
 
 [pull_request]
+# https://graphite.com/blog/the-ideal-pr-is-50-lines-long
 max_changed_lines = 200
 ai_max_changed_lines = 50
+# https://graphite.com/guides/best-practices-managing-pr-size
 max_changed_files = 10
+ai_max_changed_files = 3
+require_issue_reference = true
 
 [branch]
 # https://conventionalbranch.org
 conventional_branch = true
+allow_branch_types = [
+	"feature",
+	"feat",
+	"bugfix",
+	"fix",
+	"hotfix",
+	"release",
+	"chore",
+	"ai",
+	"claude",
+	"codex",
+	"copilot",
+	"cursor",
+]
+allow_branch_names = ["main"]
